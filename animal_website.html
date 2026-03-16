@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALL ABOUT THE WONDERFUL AMAZING ANIMALS</title>
+<style>
+body{font-family:Arial, sans-serif;margin:0;background:linear-gradient(#e8fbe8,#c9f2ff);} 
+header{background:#2e8b57;color:white;text-align:center;padding:30px;}
+h1{margin:0;font-size:42px;}
+nav{background:#1f5e3c;padding:12px;text-align:center;}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;font-size:18px;}
+nav a:hover{text-decoration:underline;}
+.container{padding:25px;max-width:900px;margin:auto;}
+.animal-card{background:white;border-radius:14px;padding:20px;margin:20px 0;box-shadow:0 6px 12px rgba(0,0,0,0.15);} 
+.animal-card img{width:100%;border-radius:10px;margin-top:10px;}
+.funfact{background:#fff8dc;border-left:6px solid orange;padding:12px;margin-top:10px;border-radius:8px;}
+.quiz{background:#eef9ff;border-radius:14px;padding:20px;margin-top:30px;box-shadow:0 6px 12px rgba(0,0,0,0.15);} 
+button{padding:10px 18px;border:none;background:#2e8b57;color:white;border-radius:8px;font-size:16px;cursor:pointer;margin-top:10px;}
+button:hover{background:#246b46;}
+footer{background:#2e8b57;color:white;text-align:center;padding:15px;margin-top:40px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ALL ABOUT THE WONDERFUL AMAZING ANIMALS</h1>
+<p>Discover cool animals, fun facts, and test your knowledge!</p>
+</header>
+
+<nav>
+<a href="#mammals">Mammals</a>
+<a href="#birds">Birds</a>
+<a href="#ocean">Ocean Animals</a>
+<a href="#quiz">Animal Quiz</a>
+</nav>
+
+<div class="container">
+
+<div id="mammals" class="animal-card">
+<h2>🦁 Lions</h2>
+<p>Lions are powerful mammals often called the "king of the jungle." They live in groups called prides and work together to hunt.</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" alt="Lion">
+<div class="funfact">Fun Fact: A lion's roar can be heard up to 8 kilometers away!</div>
+</div>
+
+<div class="animal-card">
+<h2>🐘 Elephants</h2>
+<p>Elephants are the largest land animals on Earth. They are extremely intelligent and have strong family bonds.</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg" alt="Elephant">
+<div class="funfact">Fun Fact: Elephants use their trunks to drink water, grab food, and even give themselves showers.</div>
+</div>
+
+<div id="birds" class="animal-card">
+<h2>🦅 Eagles</h2>
+<p>Eagles are powerful birds of prey with amazing eyesight. They can see prey from very far away.</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Bald_Eagle_Portrait.jpg" alt="Eagle">
+<div class="funfact">Fun Fact: An eagle's eyesight is about 4–5 times stronger than a human's!</div>
+</div>
+
+<div id="ocean" class="animal-card">
+<h2>🐬 Dolphins</h2>
+<p>Dolphins are highly intelligent ocean animals that communicate with clicks and whistles.</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Dolphins_in_the_Red_Sea.jpg" alt="Dolphin">
+<div class="funfact">Fun Fact: Dolphins sleep with one eye open so they can watch for danger.</div>
+</div>
+
+<div class="animal-card">
+<h2>🦈 Sharks</h2>
+<p>Sharks are ancient ocean predators that have existed for more than 400 million years.</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/White_shark.jpg" alt="Shark">
+<div class="funfact">Fun Fact: Some sharks can detect a single drop of blood in a huge amount of water.</div>
+</div>
+
+<div id="quiz" class="quiz">
+<h2>🐾 Animal Quiz</h2>
+<p>Which animal is the largest land animal?</p>
+
+<label>
+<input type="radio" name="q1" value="lion"> Lion
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="elephant"> Elephant
+</label><br>
+
+<label>
+<input type="radio" name="q1" value="eagle"> Eagle
+</label><br>
+
+<button onclick="checkAnswer()">Check Answer</button>
+
+<p id="result"></p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Wonderful Amazing Animals Website 🐾</p>
+</footer>
+
+<script>
+function checkAnswer(){
+const answers=document.getElementsByName('q1');
+let selected="";
+for(let a of answers){
+if(a.checked){selected=a.value}
+}
+
+if(selected==="elephant"){
+document.getElementById('result').innerText="✅ Correct! Elephants are the largest land animals.";
+}else if(selected!==""){
+document.getElementById('result').innerText="❌ Not quite! Try again.";
+}else{
+document.getElementById('result').innerText="Please choose an answer.";
+}
+}
+</script>
+
+</body>
+</html>
